@@ -1,37 +1,78 @@
-# TED 01 — Streaming de Filmes e Séries
 
-**Cenário 04**
 
-## Situação
+1. Nome dos integrantes da dupla
 
-Analise o consumo de conteúdos de uma plataforma de streaming, relacionando usuários, títulos, gêneros, visualizações e avaliações.
+* Integrante 1: Marco Antonio Klepac Neto
+* Integrante 2: Thulio Augusto Sousa Barros
 
-Os arquivos da pasta `dados/` representam os dados brutos que deverão ser utilizados na solução. Os dados contêm registros repetidos e informações que deverão ser organizadas e relacionadas pelo programa.
+2. Cenário recebido
 
-## Análises obrigatórias do cenário
+O cenário recebido apresenta dados relacionados a conteúdos e suas respectivas visualizações. Os dados foram disponibilizados em dois arquivos CSV: um contendo informações dos conteúdos e outro contendo informações sobre as visualizações realizadas pelos usuários.
 
-- Identificar os conteúdos mais assistidos.
-- Calcular a avaliação média por gênero.
-- Usar conjuntos para comparar usuários que assistiram a dois gêneros diferentes, identificando usuários em comum.
+Os conteúdos possuem informações como título, gênero e duração. Já os registros de visualizações possuem informações como usuário, conteúdo assistido, quantidade de visualizações e avaliação.
 
-## Requisitos obrigatórios
+3. Descrição resumida da solução
 
-A solução da dupla deverá:
-1. Modelar os dados utilizando listas, tuplas, dicionários e estruturas aninhadas.
-2. Utilizar `set` para eliminar duplicidades e realizar pelo menos uma operação de união, interseção ou diferença.
-3. Utilizar pelo menos duas List Comprehensions para filtragem ou transformação.
-4. Utilizar pelo menos uma Dict Comprehension.
-5. Criar pelo menos 3 funções.
-6. Implementar pelo menos 3 consultas/análises diferentes sobre os dados.
-7. Apresentar os resultados de forma organizada no terminal.
-8. Explicar no README as principais estruturas utilizadas e a justificativa das escolhas.
+Foi desenvolvido um programa em Python para realizar a leitura, organização, tratamento e análise dos dados fornecidos.
 
-## Entrega
+O programa lê os dois arquivos CSV, organiza as informações utilizando diferentes estruturas de dados e relaciona os conteúdos às suas respectivas visualizações.
 
-O código deverá ser desenvolvido no repositório GitHub da dupla. O repositório deverá conter:
-- `README.md`
-- pasta `dados/` com os arquivos fornecidos
-- pasta `src/` com o código Python
+Também são realizados tratamentos de dados duplicados utilizando conjuntos (`set`) e operações de conjuntos. O programa utiliza List Comprehension e Dict Comprehension para realizar filtragens e transformações.
 
-Não altere os dados originais fornecidos. Caso precise criar dados derivados, salve-os separadamente.
+Por fim, são realizadas diversas análises e os resultados são apresentados de forma organizada no terminal.
 
+4. Estruturas de dados utilizadas
+
+Foram utilizadas as seguintes estruturas:
+
+* **Listas:** utilizadas para armazenar os conteúdos e os registros de visualizações.
+* **Tuplas:** utilizadas para armazenar os gêneros dos conteúdos.
+* **Dicionários:** utilizados para representar as informações de cada conteúdo e cada registro de visualização.
+* **Estruturas aninhadas:** utilizadas para relacionar cada conteúdo às suas respectivas visualizações.
+* **Sets:** utilizados para identificar e eliminar dados duplicados e realizar operações de interseção.
+* **List Comprehension:** utilizadas para filtrar conteúdos com duração superior a 100 minutos e criar uma lista contendo os títulos.
+* **Dict Comprehension:** utilizada para criar um dicionário relacionando o ID dos conteúdos aos seus respectivos títulos.
+
+5. Principais análises realizadas
+
+O programa realiza diferentes análises sobre os dados, entre elas:
+
+1. Quantidade total de conteúdos cadastrados.
+2. Quantidade total de registros de visualizações.
+3. Quantidade de usuários diferentes.
+4. Total de visualizações.
+5. Identificação do conteúdo mais visualizado.
+6. Média das avaliações realizadas pelos usuários.
+7. Identificação dos conteúdos com duração superior a 100 minutos.
+8. Filtragem dos conteúdos por gênero.
+9. Identificação da quantidade de registros duplicados.
+10. Identificação de usuários em comum através da operação de interseção de conjuntos.
+
+6. Instruções para executar o programa
+
+Para executar o programa, é necessário ter o Python instalado no computador.
+
+Os arquivos devem estar organizados na mesma pasta:
+
+* `programa.py`
+* `conteudos(1).csv`
+* `visualizacoes(1).csv`
+
+Depois, abra o terminal na pasta onde os arquivos estão localizados e execute:
+
+```bash
+python programa.py
+```
+
+Após a execução, os resultados das análises serão apresentados diretamente no terminal de forma organizada.
+
+7. Funções utilizadas
+
+O programa possui quatro funções principais:
+
+* `calcular_total_visualizacoes()` — calcula o total de visualizações.
+* `calcular_media_avaliacoes()` — calcula a média das avaliações.
+* `encontrar_mais_visualizado()` — identifica o conteúdo com maior número de visualizações.
+* `filtrar_por_genero()` — filtra os conteúdos de acordo com o gênero escolhido.
+
+Essas funções foram utilizadas para organizar o processamento e facilitar a realização das análises.
